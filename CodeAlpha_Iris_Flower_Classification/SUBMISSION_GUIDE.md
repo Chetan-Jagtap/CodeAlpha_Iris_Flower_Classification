@@ -12,7 +12,7 @@ git remote add origin https://github.com/YOUR_USERNAME/CodeAlpha_Iris_Flower_Cla
 git push -u origin main
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username. Git installation and authentication are required.
+Chetan-Jagtap
 
 ## LinkedIn internship status
 **Professional option:** "I am excited to begin my Data Science internship projects with @CodeAlpha. I will work with Python, data analysis, and machine learning to solve practical problems. #CodeAlpha #DataScience #Python"
@@ -30,6 +30,6 @@ Replace `YOUR_USERNAME` with your GitHub username. Git installation and authenti
 ## Final checklist
 - Run and inspect results before uploading.
 - Publish a video that shows actual model outputs.
-- Replace `YOUR_USERNAME` in links.
+- Chetan-Jagtap
 - Complete the required number of internship tasks.
 - Follow only the official submission form supplied in the WhatsApp group.
